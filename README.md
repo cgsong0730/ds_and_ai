@@ -28,6 +28,14 @@ conda install plotly
 conda install scikit-learn
 ```
 
+### Chapter 11
+
+```
+conda install -c conda-forge scikit-image
+pip install -U ultralytics
+conda install keras
+```
+
 
 
 ## Installing the font
